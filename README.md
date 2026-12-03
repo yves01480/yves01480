@@ -2,8 +2,6 @@
 
 AI-native product engineer building developer tools, dependable automation, and commerce products.
 
-我專注把產品想法做成可運作、可驗證、可長期維護的系統：從使用者介面與 AI（人工智慧）工作流程，到部署、監測與日常營運。
-
 ## Featured public work
 
 | Project | What it is | Explore |
